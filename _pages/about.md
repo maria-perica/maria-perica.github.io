@@ -8,9 +8,8 @@ redirect_from:
 ---
 ## About Me 
 
-I am a clinical research scientist studying how environmental factors and substance use influence brain development during adolescence. My work bridges neuroscience and psychology, integrating cognitive, behavioral, survey, and neuroimaging data to examine the neurobiological basis of adolescent development. I primarily do this through multilevel and longitudinal modeling in R. In my clinical work, I have extensive training in evidence-based psychotherapies, and primarily use CBT and ACT.
+Dr. Maria Perica (she/her) is an Associate Research Scientist in the Plasticity in Neurodevelopment (PINE) Lab at Northeastern University. She received a B.S. in Neural Science from New York University and an M.S. and Ph.D. in Clinical Psychology from the University of Pittsburgh (mentor: Dr. Beatriz Luna). She completed her Clinical Psychology Internship and F32-supported Postdoctoral Fellowship at the Medical University of South Carolina (mentor: Dr. Lindsay Squeglia).
 
-I earned my Ph.D. in Clinical Psychology from the University of Pittsburgh under the mentorship of Dr. Beatriz Luna and completed my Psychology Internship at the Charleston Consortium (MUSC + VA). I am currently a Postdoctoral Fellow at the Medical University of South Carolina with Dr. Lindsay Squeglia.
+Dr. Perica's research is broadly interested in how environmental experiences and exposures shape brain development, in particular alcohol/substance use and adversity. Her work bridges neuroscience and psychology, integrating cognitive, behavioral, and neuroimaging data, with specific expertise in multilevel and longitudinal modeling in R. Clinically, she is trained in evidence-based psychotherapies, primarily Cognitive Behavioral Therapy (CBT) and Acceptance and Commitment Therapy (ACT).
 
-
-
+Outside of research, she enjoys meandering/lollygagging, starting/abandoning new hobbies, reading, and birding.
