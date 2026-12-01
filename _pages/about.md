@@ -12,4 +12,4 @@ Dr. Maria Perica (she/her) is an Associate Research Scientist in the Plasticity 
 
 Dr. Perica's research is broadly interested in how environmental experiences and exposures shape brain development, in particular alcohol/substance use and adversity. Her work bridges neuroscience and psychology, integrating cognitive, behavioral, and neuroimaging data, with specific expertise in multilevel and longitudinal modeling in R. Clinically, she is trained in evidence-based psychotherapies, primarily Cognitive Behavioral Therapy (CBT) and Acceptance and Commitment Therapy (ACT).
 
-Outside of research, she enjoys meandering/lollygagging, starting/abandoning new hobbies, reading, and birding.
+Outside of research, she enjoys meandering/lollygagging, starting new hobbies, abandoning new hobbies, reading, and birding.
